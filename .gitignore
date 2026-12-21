@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.log
+.venv/
+venv/
+.DS_Store
+outputs/*.png
+outputs/*.json
+!outputs/.gitkeep
