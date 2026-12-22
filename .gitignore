@@ -10,3 +10,5 @@ venv/
 outputs/*.png
 outputs/*.json
 !outputs/.gitkeep
+papers_for_doc2x/
+
